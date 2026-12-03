@@ -128,7 +128,7 @@ O painel usa a categoria do campo `risco_evasao` quando esse campo existe e cont
 
 ## 🛠️ Tecnologias Utilizadas
 
-- **Linguagem:** Python 3.12
+- **Linguagem:** Python 3.14.6 (ambiente virtual `.venv`)
 - **Framework Web & Interface:** Dash (`dash`, `dash-core-components`, `dash-html-components`, `dash-bootstrap-components`)
 - **Visualização de Dados:** Plotly Express & Plotly Graph Objects
 - **Manipulação de Dados:** Pandas & NumPy
