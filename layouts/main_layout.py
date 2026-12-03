@@ -141,7 +141,7 @@ def build_main_layout(df: pd.DataFrame) -> html.Div:
                                                     {"label": "Papel no projeto", "value": "papel"},
                                                     {"label": "Tipo de instituição", "value": "tipo_instituicao"},
                                                 ],
-                                                value="turno",
+                                                value="curso",
                                                 clearable=False,
                                                 searchable=False,
                                             ),
