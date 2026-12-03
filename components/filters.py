@@ -6,6 +6,16 @@ def build_filters_panel(options: dict[str, list[str]]) -> html.Div:
         className="filters-panel",
         children=[
             html.Div(
+                className="filters-heading",
+                children=[
+                    html.H2("Filtros de análise", className="section-title"),
+                    html.P(
+                        "Ajuste o recorte dos dados; os indicadores e gráficos serão atualizados.",
+                        className="section-description",
+                    ),
+                ],
+            ),
+            html.Div(
                 className="filters-grid",
                 children=[
                     html.Div(
