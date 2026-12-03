@@ -33,7 +33,7 @@ def build_main_layout(df: pd.DataFrame) -> html.Div:
             html.Details(
                 className="about-panel",
                 children=[
-                    html.Summary("Sobre o projeto"),
+                    html.Summary("Sobre o SWITAB"),
                     html.Div(
                         className="about-content",
                         children=html.P(
